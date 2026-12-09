@@ -19,7 +19,7 @@ export const Home = () => {
                                 Gen.<rt>Golf-Echo-Nov</rt>
                             </ruby>
                             <br />
-                            A Front-End developer and UX/UI designer based in Barcelona.
+                            An agentic developer and UX/UI designer based in Barcelona.
                         </h1>
                     </header>
                     <span aria-hidden="true">****</span>
@@ -31,18 +31,18 @@ export const Home = () => {
                             About me
                         </h2>
                         <p className="mb-3">
-                            Before getting into engineering, I was obsessed with design and user experiences.
+                            I started in design, got obsessed with user experience, then moved into engineering.
                         </p>
                         <p className="mb-3">
-                            Now, I love turning ideas into clean, scalable apps that people actually enjoy using.
+                            Now I design and build software with AI agents in the loop. I write the specs, set up the tools and guardrails, and let agents do the repetitive work. I check what they produce, and I keep the craft and the product decisions for myself.
                         </p>
                         <p className="mb-3">
-                            I build fast, intuitive, and beautifully crafted web apps with{" "}
+                            I build fast, well-made web apps and the automations around them, using{" "}
                             <kbd>
-                                <kbd>React</kbd>, <kbd>JavaScript</kbd>, <kbd>Redux</kbd>,{" "}
-                                <kbd>Tailwind</kbd>, <kbd>Python</kbd>
+                                <kbd>React</kbd>, <kbd>JavaScript</kbd>, <kbd>Tailwind</kbd>,{" "}
+                                <kbd>Python</kbd>, <kbd>Claude</kbd>, <kbd>MCP</kbd>, <kbd>Agent workflows</kbd>
                             </kbd>.
-                            I blend user-focused thinking with clean, maintainable code.
+                            I combine user-focused design with code that's clean, tested and maintained by humans.
                         </p>
                     </section>
 
@@ -51,7 +51,7 @@ export const Home = () => {
                     >
                         <h2 id="contact-heading" className="sr-only">   Contact links  </h2>
 
-                        <p>Let's talk</p>
+                        <p>Building with agents? Let's talk</p>
                         <ul className="flex gap-4" role="list">
                             <li>
                                 <a href="mailto:geniabichino@gmail.com" aria-label="Send me an email"

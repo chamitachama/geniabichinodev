@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" font-family="'Roboto Mono', monospace">
+  <rect width="600" height="400" fill="#4a29ae"/>
+  <g stroke="#ffffff" stroke-opacity="0.08">
+    <path d="M0 50H600M0 100H600M0 150H600M0 200H600M0 250H600M0 300H600M0 350H600"/>
+    <path d="M50 0V400M100 0V400M150 0V400M200 0V400M250 0V400M300 0V400M350 0V400M400 0V400M450 0V400M500 0V400M550 0V400"/>
+  </g>
+  <g fill="none" stroke="#f5f5f5" stroke-width="4" stroke-linejoin="round">
+    <path d="M230 210 L300 150 L370 210 V290 H230 Z"/>
+    <rect x="285" y="240" width="30" height="50"/>
+  </g>
+  <rect x="190" y="310" width="220" height="34" rx="2" fill="#fff81e"/>
+  <text x="300" y="333" text-anchor="middle" font-size="18" font-weight="700" fill="#000">agent → post → inbox</text>
+  <text x="300" y="100" text-anchor="middle" font-size="30" font-weight="700" fill="#f5f5f5">Cheap Charming Houses</text>
+</svg>
