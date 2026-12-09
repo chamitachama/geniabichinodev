@@ -37,7 +37,7 @@ export const Portfolio = () => {
                         <figure>
                             <img src="cch-cover.svg" alt="Cheap Charming Houses project cover" />
                             <h3 className="m-2">Cheap Charming Houses</h3>
-                            <p className="m-2">A property-discovery project running for 5 years, with an Instagram audience and a Sunday newsletter. I built the agentic layer behind it: workflows that publish to Instagram, agents that draft and fact-check the newsletter, and custom MCP tools that connect them to the house data.</p>
+                            <p className="m-2">A 5-year house-hunting project, now run by agents I built: Instagram posts, newsletter drafts and fact-checks.</p>
                             <ul className="m-2">
                                 <li className="list-tag">Claude</li>
                                 <li className="list-tag">MCP</li>
@@ -57,7 +57,7 @@ export const Portfolio = () => {
                                 className="btn custom_button border"
                                 rel="noopener noreferrer"
                                 href="https://cheapcharminghouses.com"
-                                > Visit site
+                                > Web
                             </a>
                         </div>
                     </section>
